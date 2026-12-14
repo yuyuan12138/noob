@@ -6,7 +6,7 @@ It is just my interest.
 
 # Reference
 
-- **[SDL2](https://libsdl.org)** – Cross-platform development library used for window management, rendering, event handling, and high-resolution frame timing (`SDL_GetPerformanceCounter`). Licensed under the [zlib License](https://libsdl.org).
+See specific README.md in every project. 
 
 # Lisence
 
