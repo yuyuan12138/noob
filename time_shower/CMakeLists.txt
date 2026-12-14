@@ -8,7 +8,7 @@ set(CMAKE_C_EXTENSIONS OFF)
 
 find_package(SDL2 REQUIRED)
 
-add_executable(time_shower src/main.c)
+add_executable(time_shower src/main.c src/utils.c)
 
 target_include_directories(time_shower PRIVATE include/)
 
